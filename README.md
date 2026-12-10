@@ -5,6 +5,14 @@
 **Ortam:** Ubuntu 22.04 LTS · ROS 2 Humble · ArduPilot SITL · PyQt5  
 
 ---
+<img width="748" height="477" alt="gcs_normal" src="https://github.com/user-attachments/assets/0d9c8aeb-b5e7-4c59-bcee-cdd6d8e74a29" />
+<img width="748" height="477" alt="gcs_failsafe" src="https://github.com/user-attachments/assets/787848ea-1f34-4d4b-af28-72401aca6834" />
+<img width="931" height="502" alt="rqt_graph" src="https://github.com/user-attachments/assets/61e5e91b-2806-4bd4-b76a-1bed0415603d" />
+
+
+
+
+
 
 ## Özet (Abstract)
 
