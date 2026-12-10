@@ -6,8 +6,11 @@
 
 ---
 <img width="748" height="477" alt="gcs_normal" src="https://github.com/user-attachments/assets/0d9c8aeb-b5e7-4c59-bcee-cdd6d8e74a29" />
+*Şekil 1. Normal uçuş (`GUIDED`) sırasında canlı telemetri verileri (7.0 m bağıl irtifa, %88 batarya) ve sağlıklı bağlantı (`BAĞLI (CONNECTED)`) durumu.*
 <img width="748" height="477" alt="gcs_failsafe" src="https://github.com/user-attachments/assets/787848ea-1f34-4d4b-af28-72401aca6834" />
+*Şekil 2. Yapay bağlantı kesintisi simülasyonu sonrası `LINK_LOST` tespiti, %100 paket kaybı ve otomatik `RTL` (eve dönüş) failsafe geçişi.*
 <img width="931" height="502" alt="rqt_graph" src="https://github.com/user-attachments/assets/61e5e91b-2806-4bd4-b76a-1bed0415603d" />
+*Şekil 3. `/mavlink_failsafe_bridge` ve `/mavlink_gcs_ui` düğümleri arasındaki `/telemetry/*` ve `/command/*` ROS 2 haberleşme topolojisi (`rqt_graph`).*
 
 
 
