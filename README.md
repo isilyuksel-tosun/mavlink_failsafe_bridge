@@ -34,9 +34,9 @@ Köprü düğümü, son alınan geçerli `HEARTBEAT` paketinin zaman damgasını
 
 $$\Delta t = t_{\text{now}} - t_{\text{last}}$$
 
-Bağlantı durumu ve tahmini paket kaybı oranı ($L_{\%}$) aşağıdaki karar kuralına göre belirlenir:
+Bağlantı durumu ve tahmini paket kaybı oranı ($L_{\text{loss}}$) aşağıdaki karar kuralına göre belirlenir:
 
-$$\text{Durum} = \begin{cases} \text{CONNECTED}, & \Delta t \le \tau_{\text{timeout}} \\ \text{LINK\_LOST}, & \Delta t > \tau_{\text{timeout}} \end{cases}$$
+$$\text{Durum} = \begin{cases} \text{CONNECTED}, & \Delta t \le \tau_{\text{timeout}} \\ \text{LINK-LOST}, & \Delta t > \tau_{\text{timeout}} \end{cases}$$
 
 Burada $\tau_{\text{timeout}} = 1.5\text{ s}$ olarak tanımlanmıştır. Bağlantı `LINK_LOST` durumuna geçtiği anda sistem `MAV_CMD_DO_SET_MODE` üzerinden kontrolcüye `RTL` mod geçiş paketini gönderir.
 
