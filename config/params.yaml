@@ -1,0 +1,4 @@
+mavlink_failsafe_bridge:
+  ros__parameters:
+    connection_url: "udpin:127.0.0.1:14550"
+    heartbeat_timeout: 1.5
